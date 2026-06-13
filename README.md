@@ -1,8 +1,8 @@
 # Aplikasi Blog UAS
 
 ## Informasi Mahasiswa
-- **Nama Lengkap:** [Nama Anda]
-- **NIM:** [NIM Anda]
+- **Nama Lengkap:** Ahmad Damar Amrullah
+- **NIM:** 240605110220
 
 ## Deskripsi Aplikasi
 Aplikasi ini adalah Sistem Manajemen Blog (CMS) yang dibangun menggunakan Laravel. Aplikasi ini memiliki fitur untuk administrator (penulis) dapat mengelola artikel, kategori artikel, dan profil penulis. Aplikasi juga memiliki halaman publik untuk pengunjung yang menampilkan daftar artikel terbaru, penyaringan berdasarkan kategori, serta halaman detail artikel lengkap beserta artikel terkait. Tema yang digunakan bersifat bersih, sederhana, dan elegan.
@@ -17,4 +17,4 @@ Aplikasi ini adalah Sistem Manajemen Blog (CMS) yang dibangun menggunakan Larave
 7. Buka browser dan akses `http://localhost:8000` untuk melihat halaman pengunjung, atau `/login` untuk masuk ke CMS.
 
 ## Tautan Video YouTube Demonstrasi
-[Masukkan Link Video YouTube Anda di Sini]
+https://youtu.be/WsnV1G03Jlw

@@ -29,7 +29,11 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="{{ route('public.index') }}">Beranda</a></li>
+                    @auth
+                    <li class="nav-item"><a class="nav-link" href="{{ route('dashboard') }}">Dashboard CMS</a></li>
+                    @else
                     <li class="nav-item"><a class="nav-link" href="{{ route('login') }}">Login CMS</a></li>
+                    @endauth
                 </ul>
             </div>
         </div>
